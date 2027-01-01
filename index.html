@@ -1,44 +1,54 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<title>Brad Cline</title>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-	<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
-	<link rel="stylesheet" type="text/css" href="NewWhiteBlack.css">
-	<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-	<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brad Cline | Software Engineering &amp; Application Development</title>
+  <meta name="description" content="Brad Cline is a software engineer building intuitive desktop, mobile, web, and backend applications.">
+  <meta name="theme-color" content="#141b19">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-
-	<div class="container contactContainer">
-		<div class="row justify-content-center">
-			<ul class="nav nav-pills">
-				<li class="nav-item"><a class="nav-link active" href="">About Me</a></li>  <!-- Add data-toggle="pill" if pills stop working -->
-		  		<li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-		  		<li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
-		  		<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-			</ul>
-		</div>
-		<hr class="rounded">
-		<div class="row animation1 justify-content-center">
-			<div class="container homeContainer">
-				<div class="row homePageText"><h1>Hi, I'm Brad!</h1></div>
-				<div class="row homePageText"> <h5>I'm a software engineer currently working in the biotech space, and I love to work on projects that make a difference. I have a passion for education and creating a satisfying user experience. Let's work together to make the ordinary extraordinary!</h5></div>			
-			</div>
-		</div>
-</div>
-	
-
-	<footer class="footer">
-		<div class="footerContainer home justify-content-center">
-			<a href="mailto: brad@bradclinedev.com"><img src="email.png" alt="Email" width="40px" height="40px" style="margin-right: 1rem"></a>
-			<a href="https://www.linkedin.com/in/bradley-cline" target="_blank"><img src="linkedin.png" alt="LinkedIn" width="40px" height="40px" style="margin-right: 1rem"></a>
-			<a href="https://www.github.com/bradley-cline" target="_blank"><img src="github.png" alt="GitHub" width="40px" height="40px"></a>
-		</div>
-	</footer>
-		
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-row">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">BC</span>Brad Cline</a>
+  <nav class="site-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">About</a><a href="projects.html">Work</a><a href="resume.html">Résumé</a><a href="contact.html">Contact</a><a class="nav-github" href="https://github.com/bradley-cline">GitHub <span aria-hidden="true">↗</span></a></nav>
+  <button type="button" class="theme-toggle" hidden aria-label="Switch to light theme">Light mode</button>
+</div></header>
+<main class="shell" id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div><p class="hero-name">Hi, I’m Brad.</p><h1 id="hero-title">Software that makes complex work <em>simpler.</em></h1></div>
+    <div class="hero-copy"><p>I’m a software engineer who enjoys building intuitive applications, solving challenging problems, and turning ideas into something people can actually use. My work spans desktop, mobile, web, and backend software.</p>
+      <div class="actions"><a class="button" href="projects.html">Explore my work <span aria-hidden="true">→</span></a><a class="button secondary" href="resume.html">View résumé</a></div>
+    </div>
+  </section>
+  <section aria-labelledby="featured-heading">
+    <div class="section-heading"><h2 id="featured-heading">Featured project</h2><a class="text-link" href="projects.html">All projects <span aria-hidden="true">→</span></a></div>
+    <article class="feature" aria-labelledby="fur-title">
+  <div class="feature-copy">
+    <span class="feature-type">Independent product development · 2024–present</span>
+    <h2 id="fur-title">The Fur Reserve</h2>
+    <p>A cross-platform animal rescue management application that turns record keeping, medical care, documents, and daily tasks into one connected workflow.</p>
+    <dl class="feature-metrics">
+      <div><dt>~200</dt><dd>Animal records managed by an active rescue</dd></div>
+      <div><dt>iOS, Android, web</dt><dd>One shared application experience</dd></div>
+    </dl>
+    <a class="button" href="projects.html#fur-reserve">Explore the project <span aria-hidden="true">→</span></a>
+  </div>
+  <figure class="feature-art"><img class="product-icon" src="assets/fur-reserve-icon.webp" width="650" height="650" alt="The Fur Reserve app icon, a dog and cat silhouette on teal and pink artwork"></figure>
+</article>
+  </section>
+  <section class="section" aria-labelledby="experience-heading">
+    <div class="section-heading"><div><h2 id="experience-heading">Professional experience</h2><p>Commercial software, scientific applications, and high-reliability systems.</p></div><a class="text-link" href="resume.html">Full résumé <span aria-hidden="true">→</span></a></div>
+    <div class="experience-list">
+      <article class="experience-row"><div><h3>BlueHalo (AV Inc.)</h3><p class="role">Senior Software Engineer</p></div><p>Python API development, software integration, and interactive simulation.</p><span class="date">2025–present</span></article>
+      <article class="experience-row"><div><h3>OpenEye / Cadence</h3><p class="role">Technical Developer</p></div><p>C++ and Qt desktop applications, scientific visualization, and user-facing tools.</p><span class="date">2022–2025</span></article>
+      <article class="experience-row"><div><h3>Sandia National Laboratories</h3><p class="role">R&amp;D Software Engineer</p></div><p>Java and JavaFX desktop software for complex analytical workflows.</p><span class="date">2021–2022</span></article>
+    </div>
+  </section>
+  <section class="section" aria-label="Contact"><div class="contact-band"><div><h2>Let’s connect.</h2><p>I’m interested in thoughtful software, meaningful products, and the people who build them.</p></div><div class="actions"><a class="button" href="mailto:brad@bradclinedev.com">Email me <span aria-hidden="true">→</span></a></div></div></section>
+</main>
+<footer class="site-footer"><div class="shell footer-row"><span>Brad Cline · Rio Rancho, New Mexico</span><div class="footer-links"><a href="mailto:brad@bradclinedev.com">Email</a><a href="https://github.com/bradley-cline">GitHub</a><a href="resume.html">Résumé</a></div></div></footer>
 </body>
 </html>
